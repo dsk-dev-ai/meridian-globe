@@ -11,9 +11,11 @@
 
 No API keys. No backend. No fake data.
 
-![MERIDIAN — global ops command center](docs/hero.webp)
+![MERIDIAN demo — rotating 3D globe, zooming into London, live detail card](docs/demo.gif)
 
-> The screenshot above was captured on a Saturday, so every hub is correctly marked **After hours**. Statuses turn green automatically during each city's local Mon–Fri 09:00–17:00 workday.
+[Open the live demo](https://dsk-dev-ai.github.io/meridian-globe/)
+
+> Demo captured on a Saturday, so every hub is correctly marked **After hours**. Statuses turn green automatically during each city's local Mon–Fri 09:00–17:00 workday.
 
 ---
 
@@ -40,7 +42,13 @@ Remote teams and global traders constantly ask the same question: *"Is it a good
 - **Honest failure states** — if a data source fails or a currency is not published (ECB does not publish AED), the UI says so instead of inventing values.
 - **Polished dark ops UI** — glassmorphic panels, starfield, responsive layout.
 
-### Zoomed-in view
+### Screenshots
+
+**World view**
+
+![MERIDIAN — global ops command center](docs/hero.webp)
+
+**Zoomed-in view**
 
 ![MERIDIAN — zoomed into Europe](docs/zoom.webp)
 
@@ -127,6 +135,8 @@ If you are packaging this for DSH, the UI is already isolated in `index.html` + 
 ## Contributing
 
 Issues and pull requests are welcome. If MERIDIAN is useful to you, a star helps others find it.
+
+Launch copy and sharing hooks live in [docs/LAUNCH.md](docs/LAUNCH.md).
 
 ```bash
 npm install
